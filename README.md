@@ -1,6 +1,6 @@
-# ChorderTuner
+# Vega
 
-[![CI](https://github.com/andy23512/chorder-tuner/actions/workflows/ci.yml/badge.svg)](https://github.com/andy23512/chorder-tuner/actions/workflows/ci.yml)
+[![CI](https://github.com/andy23512/vega/actions/workflows/ci.yml/badge.svg)](https://github.com/andy23512/vega/actions/workflows/ci.yml)
 
 <a alt="Nx logo" href="https://nx.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.png" width="45"></a>
 
@@ -13,19 +13,19 @@
 To run the dev server for your app, use:
 
 ```sh
-npx nx serve chorder-tuner
+npx nx serve vega
 ```
 
 To create a production bundle:
 
 ```sh
-npx nx build chorder-tuner
+npx nx build vega
 ```
 
 To see all available targets to run for a project, run:
 
 ```sh
-npx nx show project chorder-tuner
+npx nx show project vega
 ```
 
 These targets are either [inferred automatically](https://nx.dev/concepts/inferred-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) or defined in the `project.json` or `package.json` files.

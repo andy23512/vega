@@ -1,5 +1,5 @@
 {
-  "name": "chorder-tuner",
+  "name": "vega",
   "$schema": "node_modules/nx/schemas/project-schema.json",
   "includedScripts": [],
   "projectType": "application",
@@ -11,7 +11,7 @@
       "executor": "@angular/build:application",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/chorder-tuner",
+        "outputPath": "dist/vega",
         "browser": "./src/main.ts",
         "tsConfig": "tsconfig.app.json",
         "inlineStyleLanguage": "scss",
@@ -52,10 +52,10 @@
       "executor": "@angular/build:dev-server",
       "configurations": {
         "production": {
-          "buildTarget": "chorder-tuner:build:production"
+          "buildTarget": "vega:build:production"
         },
         "development": {
-          "buildTarget": "chorder-tuner:build:development"
+          "buildTarget": "vega:build:development"
         }
       },
       "defaultConfiguration": "development"
@@ -74,19 +74,19 @@
       "continuous": true,
       "executor": "@nx/web:file-server",
       "options": {
-        "buildTarget": "chorder-tuner:build",
-        "staticFilePath": "dist/chorder-tuner/browser",
+        "buildTarget": "vega:build",
+        "staticFilePath": "dist/vega/browser",
         "spa": true
       }
     },
     "deploy": {
       "executor": "angular-cli-ghpages:deploy",
       "options": {
-        "buildTarget": "chorder-tuner:build:production",
-        "baseHref": "/chorder-tuner/",
+        "buildTarget": "vega:build:production",
+        "baseHref": "/vega/",
         "name": "Tangent Chang",
         "email": "andy23512@gmail.com",
-        "dir": "dist/chorder-tuner/browser"
+        "dir": "dist/vega/browser"
       }
     }
   }

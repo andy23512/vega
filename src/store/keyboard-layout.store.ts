@@ -21,7 +21,7 @@ import {
 export const KeyboardLayoutStore = signalStore(
   { providedIn: 'root' },
   withDevtools('keyboardLayout'),
-  withStorageSync('chorderTunerKeyboardLayout'),
+  withStorageSync('vegaKeyboardLayout'),
   withState({
     selectedId: 'us',
   }),
