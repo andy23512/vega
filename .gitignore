@@ -51,3 +51,4 @@ src/asset/material-symbols-rounded-latin-full-normal.min.woff2
 !.yarn/releases
 !.yarn/patches
 !.yarn/plugins
+CLAUDE.md
